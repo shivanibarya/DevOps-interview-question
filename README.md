@@ -5,6 +5,7 @@ This repository contains a comprehensive collection of DevOps Interview Question
 It is structured tool-wise to help candidates prepare in a systematic and practical way.
 
 📂 Topics Covered
+
 🔹 A. Git
 
 Git fundamentals
